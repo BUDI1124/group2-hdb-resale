@@ -7,3 +7,4 @@ jupyter
 ipykernel
 requests
 python-dotenv
+pytest
