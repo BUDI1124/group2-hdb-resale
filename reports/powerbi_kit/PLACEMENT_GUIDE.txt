@@ -1,0 +1,56 @@
+PLACEMENT GUIDE - Group 2 HDB report (canvas 1280 x 720, 16:9)
+Select a visual > Format > General > Properties > Size and position: type X, Y, Width, Height.
+Every page: slicer strip X 84  Y 84  W 1180  H 44 | page navigator on the left rail: X 12  Y 96  W 44  H 344 (vertical)
+
+== Overview (bg_1_overview.png) ==
+  card  Transactions                               X    88  Y  148  W   218  H   62
+  card  Median price                               X   326  Y  148  W   218  H   62
+  card  Median price/sqm                           X   565  Y  148  W   218  H   62
+  card  YoY price/sqm %                            X   803  Y  148  W   218  H   62
+  card  Avg remaining lease                        X  1042  Y  148  W   218  H   62
+  Median price/sqm by month + 12M rolling (line)               X   110  Y  236  W   667  H  222
+  Median price/sqm by flat type (bar)                          X   823  Y  236  W   433  H  222
+  Transactions by year (column)                                X   110  Y  488  W   550  H  208
+  Top 10 towns by median price/sqm (bar)                       X   706  Y  488  W   550  H  208
+
+== Towns · Q1 (bg_2_towns.png) ==
+  Price/sqm growth by town, ranked (bar) - drill-through sourc X   110  Y  150  W   442  H  546
+  Town x year median price/sqm heatmap (matrix)                X   598  Y  150  W   658  H  262
+  12M rolling median price/sqm, selected towns (line)          X   598  Y  442  W   658  H  254
+
+== Lease & floors · Q2 Q3 (bg_3_lease_floors.png) ==
+  card  Median price/sqm 90+ yrs lease             X    88  Y  148  W   377  H   62
+  card  Median price/sqm <60 yrs lease             X   485  Y  148  W   377  H   62
+  card  Very-high-floor premium                    X   883  Y  148  W   377  H   62
+  Median price/sqm by lease band (column)                      X   110  Y  236  W   550  H  222
+  Remaining lease vs price/sqm by town (scatter)               X   706  Y  236  W   550  H  222
+  Premium vs low floors by storey band (column)                X   110  Y  488  W   550  H  208
+  Lease band x storey band median price/sqm (matrix)           X   706  Y  488  W   550  H  208
+
+== Flat types · Q4 (bg_4_flat_types.png) ==
+  Price/sqm growth by flat type (bar)                          X   110  Y  150  W   550  H  262
+  Price/sqm growth by flat model, top 10 (bar)                 X   706  Y  150  W   550  H  262
+  Flats sold: year x flat type heatmap (matrix)                X   110  Y  442  W   550  H  254
+  Popular flat types by region (treemap)                       X   706  Y  442  W   550  H  254
+
+== Benchmark · Q5 (bg_5_benchmark.png) ==
+  card  Our index (latest quarter)                 X    88  Y  148  W   377  H   62
+  card  HDB RPI rebased (latest)                   X   485  Y  148  W   377  H   62
+  card  Gap (index points)                         X   883  Y  148  W   377  H   62
+  Our quarterly median vs HDB Resale Price Index, 2017-Q1 = 10 X   110  Y  236  W  1146  H  276
+  What the benchmark shows (text box / smart narrative)        X   110  Y  542  W   433  H  154
+  Gap by quarter (column)                                      X   589  Y  542  W   667  H  154
+
+== Town detail (drill-through) (bg_6_town_detail.png) ==
+  card  Transactions                               X    88  Y  148  W   278  H   62
+  card  Median price                               X   386  Y  148  W   278  H   62
+  card  Median price/sqm                           X   684  Y  148  W   278  H   62
+  card  Growth rank                                X   982  Y  148  W   278  H   62
+  Median price/sqm by month vs Singapore (line)                X   110  Y  236  W   667  H  222
+  Transactions by flat type (donut or bar)                     X   823  Y  236  W   433  H  222
+  Latest transactions: month, block, street, flat type, storey X   110  Y  488  W  1146  H  208
+
+== Tooltip page "Town tooltip" (Page size: Tooltip 320 x 240, bg_tooltip_town.png) ==
+  card Median price/sqm X 12 Y 12 W 140 H 60 | card Growth rank X 168 Y 12 W 140 H 60 | line Median price/sqm by year X 12 Y 80 W 296 H 148
+
+Visual background: OFF (the theme sets 100% transparency); turn each visual Title ON - it lines up with the coloured marker.
